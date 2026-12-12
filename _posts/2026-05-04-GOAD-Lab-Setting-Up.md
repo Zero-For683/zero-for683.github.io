@@ -72,6 +72,6 @@ Platforms like HTB and TryHackMe cover the offensive side well, but you can't se
 
 ## Next
 
-Phase 1 starts with recon and enumeration, followed by the matching Wazuh analysis.
+I will writeup my attack on the AD environment, followed by a writeup on detection with wazuh.
 
 > Throughout the attack phases I use Orange Cyberdefense's [AD mindmap](https://orange-cyberdefense.github.io/ocd-mindmaps/) as a reference.
