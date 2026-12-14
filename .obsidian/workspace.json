@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-05-04-GOAD-Lab-Setting-Up.md",
+                "file": "_posts/2026-12-13-GOAD-Basic-Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-05-04-GOAD-Lab-Setting-Up"
+              "title": "2026-12-13-GOAD-Basic-Enumeration"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 392.5
+    "width": 356.5
   },
   "right": {
     "id": "1ccf6b8defa7bed3",
@@ -196,20 +196,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a671d7bc9d614357",
+  "active": "920fd5cf77caee8d",
   "lastOpenFiles": [
-    "assets/images/goad/wazuh_setup_pic.png",
-    "assets/images/goad/goad_setup_pic.png",
+    "rough_drafts/GOAD Attack Lab part 1.md",
+    "_posts/2026-12-13-GOAD-Basic-Enumeration.md",
+    "rough_drafts/TEMPLATE FILE.md",
+    "_posts/2026-05-04-GOAD-Lab-Setting-Up.md",
+    "rough_drafts/sedCok1JJ",
+    "assets/images/goad/nmap-krb5-enum-users.png",
+    "assets/images/goad/nxc-smb-users.png",
+    "assets/images/goad/kerbrute-userenum.png",
+    "assets/images/goad/nxc-users-to-file.png",
+    "assets/images/goad/krb5-conf-realms.png",
+    "assets/images/goad/rustscan-full-port-scan.png",
+    "assets/images/goad/etc-hosts-entries.png",
+    "assets/images/goad/dig-a-record-servfail.png",
+    "assets/images/goad/dig-srv-dc-lookup.png",
+    "assets/images/goad/nxc-smb-host-discovery.png",
     "rough_drafts/2026-05-06-GOAD-Lab-Phase1-Part1.md",
-    "_posts/2026-05-04-GOAD-Lab-Setting-Up.md",
-    "_posts/2026-05-04-GOAD-Lab-Setting-Up.md",
     "_posts/2026-05-06-GOAD-Lab-Phase1-Part1.md",
     "rough_drafts/2026-05-06-GOAD-Lab-Phase1-Part1.md.tmp.5436.6a340734e6ff",
     "rough_drafts/2026-05-04-GOAD-Lab-Setting-Up.md.tmp.5436.a88af5466eac",
     "_posts/2026-05-08-GOAD-Lab-Phase1-Part2.md",
     "rough_drafts/PHP RCE Exploit lab.md",
-    "Pasted image 20261211123705.png",
-    "Pasted image 20261211123647.png",
     "rough_drafts/GOAD Phase 1 part 3.md",
     "index.md",
     "CNAME",
@@ -229,20 +238,11 @@
     "assets/js/knowledge.js",
     "assets/js",
     "Gemfile",
-    "search.json",
-    "assets/images/monogram.svg",
     "_posts/2026-05-12-GOAD-Lab-Phase1-Part3.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part1.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part2.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part3.md",
-    "assets/images/goad/nxc-smb-castelblack-jonsnow.png",
-    "assets/images/goad/nxc-smb-shares-jonsnow-subnet.png",
-    "assets/images/goad/getuserspns-kerberoasting.png",
-    "assets/images/goad/getadusers-north-domain.png",
-    "assets/images/goad/nxc-password-spray-hodor.png",
-    "assets/images/goad/hashcat-asrep-cracked.png",
     "rough_drafts/GOAD Phase 1 part 2 - Detection.md",
-    "homelab/2026/05/06/GOAD-Lab-Phase1.html.md",
-    "rough_drafts/GOAD p2.md"
+    "homelab/2026/05/06/GOAD-Lab-Phase1.html.md"
   ]
 }
