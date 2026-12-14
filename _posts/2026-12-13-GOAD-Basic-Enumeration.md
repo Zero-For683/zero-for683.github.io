@@ -1,5 +1,5 @@
 ---
-title: GOAD - Lab Build & Environment Setup
+title: GOAD - Environment Enumeration
 categories:
   - homelab
 tags:
@@ -10,7 +10,7 @@ tags:
 ---
 # Active Directory Enumeration
 
-Throughout this attack phase, I'll be referencing [Orange Cyberdefense's Active Directory Mindmap](https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg).
+Throughout this attack phase, I'll be referencing [Orange Cyberdefense's Active Directory Mindmap](https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg)
 
 This is an excellent reference for organizing Active Directory enumeration and ensuring important areas aren't overlooked.
 
