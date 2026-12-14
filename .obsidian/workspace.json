@@ -196,8 +196,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a671d7bc9d614357",
+  "active": "693d53227d932217",
   "lastOpenFiles": [
+    "projects.md.tmp.20372.cf8daaa44ed2",
     "rough_drafts/GOAD Attack Lab part 1.md",
     "_posts/2026-12-13-GOAD-Basic-Enumeration.md",
     "rough_drafts/TEMPLATE FILE.md",
@@ -242,7 +243,6 @@
     "_posts/2026-04-01-Malware-Triage-Lab-Part1.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part2.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part3.md",
-    "rough_drafts/GOAD Phase 1 part 2 - Detection.md",
-    "homelab/2026/05/06/GOAD-Lab-Phase1.html.md"
+    "rough_drafts/GOAD Phase 1 part 2 - Detection.md"
   ]
 }

@@ -597,47 +597,6 @@ h3:hover .heading-anchor,
 .inline-links a:first-child {
   margin-right: auto;
 }
-.topic-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  margin: 24px 0 35px;
-}
-.topic-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 22px;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  color: var(--text);
-  background: var(--bg);
-  transition:
-    border-color 0.15s,
-    background 0.15s;
-}
-.topic-card:hover {
-  border-color: var(--accent);
-  background: var(--raised);
-  text-decoration: none;
-}
-.topic-number {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.1px;
-  color: var(--muted);
-}
-.page__content .topic-card h3 {
-  font-size: 19px;
-  margin: 12px 0 9px;
-  letter-spacing: -0.3px;
-}
-.page__content .topic-card p {
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--muted);
-  margin-bottom: 20px;
-}
 .card-link {
   margin-top: auto;
   color: var(--accent);
@@ -748,22 +707,6 @@ h3:hover .heading-anchor,
 #page-toc a:hover {
   color: var(--text);
   text-decoration: none;
-}
-.outline-note {
-  border-top: 1px solid var(--line);
-  padding-top: 22px;
-  font-size: 12px;
-  color: var(--muted);
-}
-.outline-note .overline {
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-.outline-note p {
-  margin: 10px 0 14px;
-}
-.outline-note a {
-  font-size: 12px;
 }
 .article-footer {
   display: flex;
@@ -898,9 +841,6 @@ dialog::backdrop {
   .article-header h1 {
     font-size: 34px;
   }
-  .topic-card {
-    padding: 18px;
-  }
 }
 @media (max-width: 1000px) {
   .site-shell {
@@ -1005,9 +945,6 @@ dialog::backdrop {
   .article-footer {
     font-size: 12px;
   }
-  .topic-card {
-    padding: 20px;
-  }
   .page__content h2 {
     font-size: 24px;
   }
@@ -1019,15 +956,6 @@ dialog::backdrop {
   .main-column {
     padding-left: 20px;
     padding-right: 20px;
-  }
-  .topic-grid {
-    grid-template-columns: 1fr;
-  }
-  .topic-card {
-    padding: 22px;
-  }
-  .page__content .topic-card p {
-    margin-bottom: 16px;
   }
   .article-footer {
     flex-direction: column;
@@ -1072,8 +1000,7 @@ dialog::backdrop {
     color: black;
   }
   .page__content pre,
-  .intro-note,
-  .topic-card {
+  .intro-note {
     background: #f7f7f7;
     color: black;
     border-color: #ccc;

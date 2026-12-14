@@ -1,5 +1,5 @@
 title: Gabriel Barbir
-description: Cybersecurity Professional • OSCP • U.S. Navy Veteran — Detection engineering, threat hunting, and SOC operations.
+description: Cybersecurity Professional • OSCP • GCIH • GSEC • U.S. Navy Veteran — Detection engineering, threat hunting, and SOC operations.
 url: https://zero-for683.github.io
 
 plugins:
@@ -18,7 +18,7 @@ header:
 
 author:
   name: "Gabriel Barbir"
-  bio: "Cybersecurity Professional • OSCP • U.S. Navy Veteran"
+  bio: "Cybersecurity Professional • OSCP • GCIH • GSEC • U.S. Navy Veteran"
   links:
     - label: "LinkedIn"
       icon: "fab fa-linkedin"

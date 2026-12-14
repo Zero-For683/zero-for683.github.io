@@ -3,7 +3,5 @@ main:
     url: /writeups/
   - title: "Projects"
     url: /projects/
-  - title: "Topics"
-    url: /categories/
   - title: "About"
     url: /about/

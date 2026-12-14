@@ -7,7 +7,7 @@ description: Technical walkthroughs, lab investigations, and security engineerin
 
 ## Browse by topic
 
-<div class="cat-pills">{% assign groups = site.categories | sort %}{% for group in groups %}<a href="{{ '/categories/' | relative_url }}#{{ group[0] | slugify }}" class="cat-pill">{{ group[0] | replace: '-', ' ' | capitalize }} <span>{{ group[1].size }}</span></a>{% endfor %}</div>
+<div class="cat-pills">{% assign groups = site.categories | sort %}{% for group in groups %}<a href="{{ '/topics/' | append: group[0] | append: '/' | relative_url }}" class="cat-pill">{{ group[0] | replace: '-', ' ' | capitalize }} <span>{{ group[1].size }}</span></a>{% endfor %}</div>
 
 ## All articles
 

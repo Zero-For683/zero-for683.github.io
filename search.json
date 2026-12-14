@@ -5,7 +5,6 @@ permalink: /search.json
 [
 {% for post in site.posts %}{"title":{{ post.title | jsonify }},"url":{{ post.url | relative_url | jsonify }},"category":{{ post.categories | join: ' ' | jsonify }},"tags":{{ post.tags | join: ' ' | jsonify }},"text":{{ post.content | markdownify | strip_html | normalize_whitespace | jsonify }}},{% endfor %}
 {"title":"About Gabriel Barbir","url":{{ '/about/' | relative_url | jsonify }},"category":"Profile","text":{{ site.author.bio | jsonify }}},
-{"title":"Projects — Atlas Industrial SOC","url":{{ '/projects/' | relative_url | jsonify }},"category":"Projects","text":"Wazuh Docker PostgreSQL Tryton ERP Vaultwarden Ubuntu Windows Server"},
-{"title":"All writeups","url":{{ '/writeups/' | relative_url | jsonify }},"category":"Navigation","text":"Browse all articles"},
-{"title":"Topics","url":{{ '/categories/' | relative_url | jsonify }},"category":"Navigation","text":"Browse by category"}
+{"title":"Projects","url":{{ '/projects/' | relative_url | jsonify }},"category":"Projects","text":"Active Directory attack detection lab Wazuh Sysmon Atlas Industrial SOC Docker Agent Tesla malware triage FlareVM REMnux RapidAscent threat hunting attribution GOAD exploit development SEH buffer overflow web security tooling"},
+{"title":"All writeups","url":{{ '/writeups/' | relative_url | jsonify }},"category":"Navigation","text":"Browse all articles"}
 ]

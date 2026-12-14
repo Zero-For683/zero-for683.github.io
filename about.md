@@ -14,7 +14,7 @@ I'm currently pursuing my bachelor's degree in cybersecurity through the SANS Te
 
 I hold the **Offensive Security Certified Professional (OSCP)** and **CompTIA Security+** certifications and completed a cybersecurity apprenticeship through RapidAscent.
 
-As part of my bachelor's program at SANS, I've earned my **GIAC Foundational Cybersecurity Technologies (GFACT)** and **GIAC Security Essentials (GSEC)** certifications. I'm currently working toward my **GIAC Certified Incident Handler (GCIH)**.
+As part of my bachelor's program at SANS, I've earned my **GIAC Foundational Cybersecurity Technologies (GFACT)**, **GIAC Security Essentials (GSEC)**, and **GIAC Certified Incident Handler (GCIH)** certifications.
 
 My training and hands-on work have covered Active Directory security, SIEM-based detection, network forensics, penetration testing, and both offensive and defensive security operations.
 

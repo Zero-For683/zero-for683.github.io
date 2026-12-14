@@ -22,7 +22,7 @@ Open http://127.0.0.1:4000. GitHub Pages can build this site directly from the e
 
 - `_data/navigation.yml`: primary navigation.
 
-- `index.md`: homepage summary and featured topics.
+- `index.md`: homepage introduction and recent writing.
 
 - `assets/css/knowledge.css`: colors, spacing, and responsive layouts.
 
