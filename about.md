@@ -5,30 +5,48 @@ permalink: /about/
 author_profile: true
 toc: true
 toc_sticky: true
+description: Cybersecurity professional and U.S. Navy veteran focused on detection engineering, incident response, and offensive security.
 ---
 
-I'm a U.S. Navy veteran and cybersecurity professional with hands-on experience in detection engineering, threat hunting, incident response, and offensive security. I've worked across Windows, Linux, and Active Directory environments, with a particular interest in understanding how systems work, how they're attacked, and how to defend them.
+I'm a cybersecurity professional who builds, attacks, and defends Windows, Linux, and Active Directory environments. I hold certifications in offensive security (OSCP), incident handling (GCIH), and security fundamentals (GSEC), and I'm working toward a bachelor's degree in cybersecurity at the SANS Technology Institute. Before cybersecurity, I spent five years in the U.S. Navy leading underwater mine-hunting operations with robotic systems.
 
-I'm currently pursuing my bachelor's degree in cybersecurity through the SANS Technology Institute.
-## Training & Certifications
+This page covers:
 
-I hold the **Offensive Security Certified Professional (OSCP)** and **CompTIA Security+** certifications and completed a cybersecurity apprenticeship through RapidAscent.
+- **Certifications and education:** the credentials I hold and the programs behind them
+- **Military background:** the operations I planned and led in the Navy
+- **Skills and tools:** the areas I work in and the tools I use
 
-As part of my bachelor's program at SANS, I've earned my **GIAC Foundational Cybersecurity Technologies (GFACT)**, **GIAC Security Essentials (GSEC)**, and **GIAC Certified Incident Handler (GCIH)** certifications.
+For hands-on examples, see my [projects](/projects/) and [writeups](/writeups/).
 
-My training and hands-on work have covered Active Directory security, SIEM-based detection, network forensics, penetration testing, and both offensive and defensive security operations.
+## Certifications and education
 
-## Military Background
+I hold five industry certifications across offensive security, incident handling, and security fundamentals:
 
-My background includes five years of experience working with robotic systems in the U.S. Navy at EODMU-1, using sonar to locate underwater mines and other objects. I planned operations, led missions, and maintained a fleet of robotic systems to support leadership throughout the full detect-to-engage sequence.
+- **OSCP:** Offensive Security Certified Professional, OffSec
+- **GCIH:** GIAC Certified Incident Handler, SANS
+- **GSEC:** GIAC Security Essentials, SANS
+- **GFACT:** GIAC Foundational Cybersecurity Technologies, SANS
+- **Security+:** CompTIA
 
-## Skills & Tools
+I earned the three GIAC certifications as part of my bachelor's program at the SANS Technology Institute. I also completed a cybersecurity apprenticeship with RapidAscent, where I produced security architecture and threat-hunting deliverables for client-style scenarios.
 
-| Area                     | Skills & Tools                                                                                    |
-| ------------------------ | ------------------------------------------------------------------------------------------------- |
-| Detection & Monitoring   | Wazuh, SIEM, detection engineering, alert tuning, log analysis                                    |
-| Offensive Security       | Penetration testing, Active Directory attacks, vulnerability assessment, Web, Exploit Development |
-| Incident Response        | Threat hunting, incident investigation, network forensics                                         |
-| Systems & Infrastructure | Windows Server, Linux (Ubuntu), Active Directory, Docker                                          |
-| Programming & Scripting  | Python, C/C++, Bash, Powershell                                                                   |
-| Security Frameworks      | NIST, STRIDE, MITRE ATT&CK, CIS                                                                   |
+## Military background
+
+I served five years in the U.S. Navy at Explosive Ordnance Disposal Mobile Unit One (EODMU-1), where I used sonar-equipped robotic systems to locate underwater mines and other objects. In that role, I:
+
+- **Planned operations** and led missions
+- **Maintained a fleet** of robotic systems
+- **Supported leadership** throughout the full detect-to-engage sequence
+
+## Skills and tools
+
+My work spans detection engineering, threat hunting, incident response, and offensive security:
+
+| Area                     | Skills and tools                                                                                                  |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| Detection and monitoring | Wazuh, security information and event management (SIEM), detection engineering, alert tuning, log analysis        |
+| Offensive security       | Penetration testing, Active Directory attacks, vulnerability assessment, web application testing, exploit development |
+| Incident response        | Threat hunting, incident investigation, network forensics                                                         |
+| Systems and infrastructure | Windows Server, Linux (Ubuntu), Active Directory, Docker                                                        |
+| Programming and scripting | Python, C/C++, Bash, PowerShell                                                                                  |
+| Security frameworks      | NIST Cybersecurity Framework (CSF), STRIDE threat modeling, MITRE ATT&CK, CIS Controls                            |

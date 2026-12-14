@@ -5,7 +5,7 @@ title: Research, Projects & Writeups
 description: Writeups, labs, and projects from my security work.
 ---
 
-<div class="intro-note"><span class="note-label">GABRIEL BARBIR</span><p>Cybersecurity Professional · OSCP · GCIH · GSEC · U.S. Navy Veteran</p><p>My work spans detection engineering, threat hunting, incident response, and offensive security. This is where I document the environments I build, the techniques I test, and what I learn along the way.</p><div class="inline-links"><a href="/about/">More about me <span aria-hidden="true">→</span></a><a href="https://www.linkedin.com/in/gabriel-barbir/">LinkedIn ↗</a><a href="https://github.com/Zero-For683">GitHub ↗</a></div></div>
+<div class="intro-note"><span class="note-label">GABRIEL BARBIR</span><p>Cybersecurity professional · OSCP · GCIH · GSEC · U.S. Navy veteran</p><p>I focus on detection engineering, incident response, and offensive security. This site collects the writeups, labs, and projects behind my résumé, and each one shows the setup, the evidence, and what I learned.</p><div class="inline-links"><a href="/about/">More about me <span aria-hidden="true">→</span></a><a href="https://www.linkedin.com/in/gabriel-barbir/">LinkedIn ↗</a><a href="https://github.com/Zero-For683">GitHub ↗</a></div></div>
 
 ## Recent writing
 

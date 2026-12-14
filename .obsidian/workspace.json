@@ -198,6 +198,8 @@
   },
   "active": "693d53227d932217",
   "lastOpenFiles": [
+    "projects.md.tmp.20372.3a81b4ab3830",
+    "about.md.tmp.20372.a5705c39dfa4",
     "projects.md.tmp.20372.cf8daaa44ed2",
     "rough_drafts/GOAD Attack Lab part 1.md",
     "_posts/2026-12-13-GOAD-Basic-Enumeration.md",
@@ -237,8 +239,6 @@
     "_layouts/topic.html",
     "assets/css/knowledge.css",
     "assets/js/knowledge.js",
-    "assets/js",
-    "Gemfile",
     "_posts/2026-05-12-GOAD-Lab-Phase1-Part3.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part1.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part2.md",

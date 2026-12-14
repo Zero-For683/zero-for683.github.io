@@ -24,7 +24,7 @@
 {% assign groups = site.categories | sort %}
 {% for group in groups %}<details class="nav-group"{% if page.categories contains group[0] %} open{% endif %}><summary>{{ group[0] | replace: '-', ' ' | capitalize }} <span>{{ group[1].size }}</span></summary><div class="nav-children">{% assign entries = group[1] | sort: 'path' | sort: 'date' | reverse %}{% for entry in entries limit:3 %}<a href="{{ entry.url | relative_url }}"{% if page.url == entry.url %} class="active" aria-current="page"{% endif %}>{{ entry.title | escape }}</a>{% endfor %}<a class="topic-archive-link" href="{{ "/topics/" | append: group[0] | append: "/" | relative_url }}">View all {{ group[1].size }} articles →</a></div></details>{% endfor %}
 </nav>
-<div class="sidebar-profile"><span class="overline">ABOUT THE AUTHOR</span><strong>Gabriel Barbir</strong><p>Cybersecurity Professional<br>OSCP · GCIH · GSEC · U.S. Navy Veteran</p><div><a href="https://www.linkedin.com/in/gabriel-barbir/">LinkedIn ↗</a><a href="https://github.com/Zero-For683">GitHub ↗</a></div></div>
+<div class="sidebar-profile"><span class="overline">ABOUT THE AUTHOR</span><strong>Gabriel Barbir</strong><p>Cybersecurity professional<br>OSCP · GCIH · GSEC · U.S. Navy veteran</p><div><a href="https://www.linkedin.com/in/gabriel-barbir/">LinkedIn ↗</a><a href="https://github.com/Zero-For683">GitHub ↗</a></div></div>
 </aside>
 <main id="main" class="main-column" tabindex="-1">
 <div class="breadcrumbs"><a href="{{ '/' | relative_url }}">Knowledge base</a><span aria-hidden="true">/</span><span>{% if page.url == '/' %}Introduction{% elsif page.collection == 'posts' %}{{ page.categories.first | replace: '-', ' ' | capitalize }}{% else %}{{ page.title }}{% endif %}</span></div>
