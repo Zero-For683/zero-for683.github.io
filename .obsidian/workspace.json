@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 381.5
   },
   "right": {
     "id": "1ccf6b8defa7bed3",
@@ -196,8 +196,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a671d7bc9d614357",
+  "active": "920fd5cf77caee8d",
   "lastOpenFiles": [
+    "rough_drafts/2026-12-14-GOAD-Harvesting-Credentials.md",
+    "rough_drafts/2026-12-15-GOAD-Enumerating-Domain.md",
     "temp_pictures",
     "temp_pictures/Pasted image 20261215145039.png",
     "temp_pictures/Pasted image 20261215145000.png",
@@ -208,8 +210,6 @@
     "temp_pictures/Pasted image 20261215142525.png",
     "temp_pictures/Pasted image 20261215142522.png",
     "temp_pictures/Pasted image 20261215141926.png",
-    "rough_drafts/2026-12-14-GOAD-.md",
-    "rough_drafts/2026-12-15-GOAD-Enumerating-Domain.md",
     "rough_drafts/TEMPLATE FILE.md",
     "rough_drafts/Untitled.md",
     "temp_pictures/Pasted image 20261215140429.png",
@@ -241,7 +241,6 @@
     "topics/offensive-security.md",
     "topics/detection-engineering.md",
     "topics",
-    "_layouts/topic.html",
     "_posts/2026-05-12-GOAD-Lab-Phase1-Part3.md",
     "_posts/2026-04-01-Malware-Triage-Lab-Part1.md"
   ]

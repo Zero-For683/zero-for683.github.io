@@ -1,5 +1,5 @@
 ---
-title: GOAD - Lab Build & Environment Setup
+title: GOAD - Enumerating Domain with Comprominsed Users
 categories:
   - homelab
 tags:
