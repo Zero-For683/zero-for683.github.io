@@ -1,5 +1,5 @@
 ---
-title: GOAD - Enumerating Domain with Comprominsed Users
+title: GOAD - Enumerating the Domain with Compromised Users
 categories:
   - homelab
 tags:
@@ -95,12 +95,15 @@ So we can input the key and secret, then run the two necessary commandlets to ge
 ![[Pasted image 20261215144617.png]]
 
 
-Looking through all of the users on each domain, we can see T.L. likely refers to `tywin.lannister`
+Looking through all of the users on each domain, we can see T.L. likely refers to `tywin.lannister` OR `tyron.lannister`
+
 
 ![[Pasted image 20261215145000.png]]
+![[Pasted image 20261216140319.png]]
 
-So we can add his creds to our loot pile and continue on. 
 
-We see he has a very interesting ACL set, `ForceChangePassword` on jamie.lannister
+To confirm, I ran a quick nxc command. 
 
-![[Pasted image 20261215145039.png]]
+![[Pasted image 20261216140531.png]]
+
+We can safely assume `tywin` is the account we compromised.
