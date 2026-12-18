@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "rough_drafts/2026-12-16-GOAD-Gaining-Privileges.md",
+                "file": "rough_drafts/Web app sec lab.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-16-GOAD-Gaining-Privileges"
+              "title": "Web app sec lab"
             }
           },
           {
@@ -210,8 +210,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a671d7bc9d614357",
+  "active": "920fd5cf77caee8d",
   "lastOpenFiles": [
+    "rough_drafts/TEMPLATE FILE.md",
+    "rough_drafts/Web app sec lab.md",
+    "rough_drafts/2026-12-16-GOAD-Gaining-Privileges.md",
     "assets/images/goad/goad-p3/Pasted image 20261216150553.png",
     "assets/images/goad/goad-p3/Pasted image 20261216150326.png",
     "assets/images/goad/goad-p3/Pasted image 20261216145859.png",
@@ -220,15 +223,12 @@
     "assets/images/goad/goad-p3/Pasted image 20261216144127.png",
     "assets/images/goad/goad-p3/Pasted image 20261216143141.png",
     "rough_drafts/2026-12-15-GOAD-Enumerating-Domain.md",
-    "rough_drafts/2026-12-16-GOAD-Gaining-Privileges.md",
     "assets/images/goad/goad-p3",
     "assets/images/goad/goad-p2/Pasted image 20261216140531.png",
     "assets/images/goad/goad-p2/Pasted image 20261216140319.png",
-    "rough_drafts/TEMPLATE FILE.md",
     "rough_drafts/2026-12-14-GOAD-Harvesting-Credentials.md",
     "temp_pictures",
     "temp_pictures/Pasted image 20261215145039.png",
-    "temp_pictures/Pasted image 20261215145000.png",
     "rough_drafts/Untitled.md",
     "_posts/2026-12-13-GOAD-Basic-Enumeration.md",
     "assets/images/goad/goad-p2",
