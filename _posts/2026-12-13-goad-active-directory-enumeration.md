@@ -202,8 +202,7 @@ Next, I added the lab's two Kerberos realms (a realm is Kerberos's term for a do
     }
 ```
 
-I don't have any credentials yet, so there's nothing to test this setup against for now.
-
 ---
 
-In Part 2, I'll use the information gathered in this post to start attacking the domain
+I don't have any credentials yet, so there's nothing to authenticate against for now. In Part 2, I'll use the information gathered here to start attacking the domain.
+
