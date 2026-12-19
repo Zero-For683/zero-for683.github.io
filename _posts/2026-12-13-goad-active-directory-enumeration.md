@@ -8,7 +8,7 @@ tags:
   - goad
   - homelab
 ---
-# Summary
+## Summary
 
 Before attacking a target, you map it. This post shows how I enumerated an Active Directory environment, **the system many companies use to manage accounts and computers for their organization**. I found 16 valid domain usernames, which an attacker could use to attack kerberos authentication and map the network further. 
 
@@ -19,7 +19,7 @@ To outline, in this post I:
 
 I used [Orange Cyberdefense's Active Directory Mindmap](https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg) as a guide for methodology and command syntax.
 
-# Initial SMB Enumeration
+## Initial SMB Enumeration
 
 I started with Server Message Block (SMB), the Windows file-sharing protocol, because a single scan quickly reveals each machine's name, operating system, and domain. I used NetExec (`nxc`) to scan the lab subnet:
 
@@ -45,7 +45,7 @@ The output above shows three hosts across two domains:
 | `WINTERFELL` | `192.168.56.11` | `north.sevenkingdoms.local` | Yes |
 | `CASTELBLACK` | `192.168.56.22` | `north.sevenkingdoms.local` | Not shown |
 
-# Identifying Domain Controllers
+## Identifying Domain Controllers
 
 Next, I identified the domain controllers, the servers that handle logins and store account data for each domain. Domain controllers advertise themselves in DNS through service (SRV) records, so I queried those records for both domains:
 
@@ -69,7 +69,7 @@ Matching these names to the earlier scan gave me **two domain controllers to tar
 - **WINTERFELL:** `192.168.56.11` — `north.sevenkingdoms.local`
 - **KINGSLANDING:** `192.168.56.10` — `sevenkingdoms.local`
 
-# Full TCP Port Scanning
+## Full TCP Port Scanning
 
 With the domain controllers identified, I scanned all 65,535 TCP ports on each host to see which services were exposed. A full `Nmap` scan can be slow, so I used `RustScan` to find open ports quickly, then passed them to `Nmap` to identify the services and versions:
 
@@ -89,7 +89,7 @@ Open 192.168.56.10:88
 
 I'll omit the complete Nmap output because of its length. Instead, I'll include relevant findings throughout the following sections whenever they become useful.
 
-# Updating the `/etc/hosts` File
+## Updating the `/etc/hosts` File
 
 Now that we've identified the domain controllers and their associated domains, we can organize this information in our local `/etc/hosts` file.
 
@@ -103,11 +103,11 @@ We'll use the hostnames and IP addresses discovered during SMB enumeration and D
 
 Keeping these entries organized makes it easier to reference the different machines and domain controllers throughout the engagement.
 
-# Username Enumeration
+## Username Enumeration
 
 With the initial network information collected, we can begin identifying domain users.
 
-## List Users with `NetExec`
+### List Users with `NetExec`
 
 Because the domain controllers allowed anonymous SMB access, I used NetExec to pull the list of domain users directly. I saved the results to a file for the next steps:
 
@@ -130,7 +130,7 @@ SMB  192.168.56.11  445  WINTERFELL    sql_svc
 ```
 
 As I confirm usernames, passwords, and working pairs, I collected them into separate `users`, `passwords`, and `creds` files.
-## Guess More Usernames with `kerbrute`
+### Guess More Usernames with `kerbrute`
 
 The usernames follow a predictable `first.last` pattern, and the lab is themed on *Game of Thrones*, so I built a second wordlist from the show's characters to catch any accounts the first method missed. I had AI generate the initial list in `first.last` format, then reviewed and cleaned it:
 
@@ -165,7 +165,7 @@ Version: v1.0.3 (9dad6e1) - 12/13/26 - Ronnie Flathers @ropnop
 
 `Kerbrute` tested 76 candidate names and confirmed 7 valid accounts in the `sevenkingdoms.local` domain, which I added to my `users` file. 
 
-# Configuring Kerberos on the Attack Machine
+## Configuring Kerberos on the Attack Machine
 
 Before moving on to attacks, I set up my Kali machine to use Kerberos, the protocol Active Directory uses to verify who a user is. My tools will need this later to authenticate to the lab's domain controllers.
 
