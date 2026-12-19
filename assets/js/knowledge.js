@@ -106,7 +106,22 @@
     wrapper.append(copy);
     copy.addEventListener("click", async () => {
       try {
-        await navigator.clipboard.writeText(pre.textContent);
+        const langDiv = pre.closest('[class*="language-"]');
+        const lang = langDiv
+          ? (langDiv.className.match(/language-([\w-]+)/) || [])[1]
+          : "";
+        let text = pre.textContent;
+        if (/^(console|shell|shellsession|shell-session|sh|bash|zsh|terminal)$/.test(lang || "")) {
+          // shell session: strip a leading "$ " (user) or "# " (root) prompt
+          text = text.replace(/^[ \t]*[$#][ \t]+/gm, "");
+        } else if (/^(powershell|pwsh|ps1|posh)$/.test(lang || "")) {
+          // PowerShell: strip a leading "PS ...> " prompt, but leave # comments alone
+          text = text.replace(/^[ \t]*PS[^\n>]*>[ \t]+/gm, "");
+        } else {
+          // other / untagged: only the unambiguous "$ " prompt
+          text = text.replace(/^[ \t]*\$[ \t]+/gm, "");
+        }
+        await navigator.clipboard.writeText(text);
         copy.textContent = "Copied";
       } catch (_) {
         copy.textContent = "Select to copy";
