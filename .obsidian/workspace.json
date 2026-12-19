@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "rough_drafts/2026-12-14-GOAD-Harvesting-Credentials.md",
+                "file": "_posts/2026-12-14-GOAD-Harvesting-Credentials.md",
                 "mode": "source",
                 "source": false
               },
@@ -210,10 +210,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "920fd5cf77caee8d",
+  "active": "a671d7bc9d614357",
   "lastOpenFiles": [
     "rough_drafts/2026-12-15-GOAD-Enumerating-Domain.md",
-    "rough_drafts/2026-12-14-GOAD-Harvesting-Credentials.md",
+    "_posts/2026-12-14-GOAD-Harvesting-Credentials.md",
     "_posts/2026-12-13-goad-active-directory-enumeration.md",
     "rough_drafts/2026-12-13-GOAD-Basic-Enumeration.md",
     "_posts/2026-12-10-GOAD-Lab-Setting-Up.md",
