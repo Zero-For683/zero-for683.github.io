@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-22-goad-detection-rules.md",
+                "file": "rough_drafts/goad-remediation.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-22-goad-detection-rules"
+              "title": "goad-remediation"
             }
           }
         ]
@@ -196,8 +199,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a671d7bc9d614357",
+  "active": "920fd5cf77caee8d",
   "lastOpenFiles": [
+    "rough_drafts/TEMPLATE FILE.md",
+    "rough_drafts/goad-remediation.md",
+    "rough_drafts/Web app sec lab.md",
+    "_posts/2026-12-22-goad-detection-rules.md",
     "rough_drafts/2026-12-22-goad-detection-rules 1.md",
     "assets/images/goad/wazuh-100218-pth.png",
     "assets/images/goad/wazuh-202101-kerberoasting.png",
@@ -206,7 +213,6 @@
     "assets/images/goad/wazuh-100215-computer-account.png",
     "assets/images/goad/wazuh-100211-group-add.png",
     "assets/images/goad/wazuh-100210-password-reset.png",
-    "_posts/2026-12-22-goad-detection-rules.md",
     "rough_drafts/2026-12-22-goad-detection-rules-roughdraft.md",
     "Pasted image 20261222135447.png",
     "Pasted image 20261222135522.png",
@@ -217,7 +223,6 @@
     "homelab/2026/12/15/goad-enumerating-domain.html.md",
     "homelab/2026/12/15",
     "homelab/2026/12",
-    "rough_drafts/TEMPLATE FILE.md",
     "_posts/2026-12-15-goad-enumerating-domain.md",
     "_posts/2026-12-14-goad-harvesting-credentials.md",
     "_posts/2026-12-13-goad-active-directory-enumeration.md",
@@ -241,7 +246,6 @@
     "writeups.md",
     "about.md",
     "_posts/2026-01-16-SOC-Building-Part-5.md",
-    "projects.md",
-    "README.md"
+    "projects.md"
   ]
 }
